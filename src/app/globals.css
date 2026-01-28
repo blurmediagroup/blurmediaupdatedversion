@@ -1,0 +1,38 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  --color-primary: #3b82f6;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1e40af;
+  --color-secondary-foreground: #ffffff;
+}
+
+body {
+  @apply text-gray-900 bg-[#aec7d6]/10;
+}
+
+.gradient-blur {
+  background: radial-gradient(
+    circle at top center,
+    rgba(59, 130, 246, 0.3),
+    transparent 70%
+  );
+}
+
+
+.white-images{
+  filter: brightness(0) invert(1);
+}
+
+/* Custom Toast Styles */
+.custom-toast-container .Toastify__toast {
+  background-color: #2973B2 !important; /* Change background color */
+  color: white !important; /* Change text color */
+}
+
+.custom-toast-container .Toastify__progress-bar {
+  background-color: white !important; /* Change progress bar color */
+  color:white;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "first_name": "Abdulaziz",
+    "last_name": "test",
+    "brand_name": "test",
+    "email": "test@gmail.com",
+    "phone": "123123123",
+    "contentTypes": [
+      "Podcast Clips"
+    ],
+    "otherContentType": "",
+    "videoQuantity": "30 videos/month",
+    "customQuantity": "",
+    "budget": 11000,
+    "otherBudget": "",
+    "notes": "asd",
+    "id": 1769270465629,
+    "timestamp": "2026-01-24T16:01:05.630Z"
+  }
+]
